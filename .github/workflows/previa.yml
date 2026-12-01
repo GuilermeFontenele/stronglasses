@@ -39,7 +39,7 @@ jobs:
           tar czf - previa | base64 -w 20000
           echo
           echo "FIM_PREVIA"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: previa-gestao
           path: previa/
